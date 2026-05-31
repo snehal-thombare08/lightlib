@@ -17,19 +17,15 @@
  * You should have received a copy of the GNU Lesser General Public License
  * along with lightlib; if not, see <https://www.gnu.org/licenses/>.
  */
-
 #pragma once
-
 #include <string>
 #include <cctype>
 #include <regex>
-
 namespace lightlib {
-
     class Validator {
     public:
         static bool password(const std::string& password);
+        static std::string passwordError(const std::string& password);
         static bool email(const std::string& email);
-
     };
 }
